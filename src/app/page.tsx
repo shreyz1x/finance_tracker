@@ -49,16 +49,42 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="mt-8 rounded-lg bg-white p-6 shadow-sm">
-          <h2 className="text-xl font-semibold">
-            Recent Finance Records
-          </h2>
+        
+<section className="mt-8 rounded-lg bg-white p-6 shadow-sm">
+  <h2 className="mb-4 text-xl font-semibold">
+    Recent Finance Records
+  </h2>
 
-          <p className="mt-3 text-gray-600">
+  <p className="mb-4 text-sm text-gray-500">
+    Read-only financial records from the chapter database.
+  </p>
+
+  <div className="overflow-x-auto">
+    <table className="w-full text-left text-sm">
+      <thead className="border-b bg-gray-50">
+        <tr>
+          <th scope="col" className="p-3">Finance ID</th>
+          <th scope="col" className="p-3">Type</th>
+          <th scope="col" className="p-3">Amount</th>
+          <th scope="col" className="p-3">Source User ID</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td
+            colSpan={4}
+            className="p-8 text-center text-gray-500"
+          >
             Finance records will appear here after
             authentication and data services are connected.
-          </p>
-        </section>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
       </div>
     </main>
   );
